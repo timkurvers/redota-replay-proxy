@@ -1,6 +1,6 @@
 # ReDota Replay Proxy
 
-![Node Version](https://badgen.net/badge/node/12+/green)
+![Node Version](https://badgen.net/badge/node/22+/green)
 
 Cloudflare worker proxy for Valve Dota 2 replays.
 
@@ -20,10 +20,10 @@ Written in [ES2020+] and published as a Cloudflare worker using [wrangler].
 1. Clone the repository:
 
    ```shell
-   git clone git://github.com/timkurvers/redota-replay-proxy.git
+   git clone https://github.com/timkurvers/redota-replay-proxy.git
    ```
 
-2. Download and install [Node.js] 12+ for your platform.
+2. Download and install [Node.js] 22+ for your platform.
 
 3. Install dependencies:
 
@@ -54,7 +54,7 @@ own the worker.
 
    Or let [direnv] do it for you automatically.
 
-8. Configure `wrangler.jsonc`.
+4. Configure `wrangler.jsonc`.
 
 Then, to publish a new version, simply run:
 
@@ -70,4 +70,4 @@ npm run publish
 [Valve]: https://www.valvesoftware.com/
 [cross-origin resource sharing]: https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS
 [direnv]: https://direnv.net/
-[wrangler]: https://github.com/cloudflare/wrangler
+[wrangler]: https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler
