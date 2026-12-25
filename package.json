@@ -11,7 +11,7 @@
     "start:dev": "wrangler dev"
   },
   "devDependencies": {
-    "@commitlint/cli": "^12.0.0",
+    "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^11.0.0",
     "@timkurvers/eslint-config": "^2.1.0",
     "eslint": "^7.12.1",
