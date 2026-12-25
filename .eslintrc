@@ -2,7 +2,7 @@
   "extends": "@timkurvers/eslint-config",
   "env": {
     "es2020": true,
-    "service-worker": true
+    "serviceworker": true
   },
   "parserOptions": {
     "ecmaVersion": 2020
