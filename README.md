@@ -43,7 +43,7 @@ To publish the worker to Cloudflare, complete these additional steps:
 
 1. Run `npx wrangler login` and authenticate with Cloudflare.
 
-2. Copy `.envrc-sample` to `.envrc` and set its `CF_ACCOUNT_ID` to the Cloudflare account that will
+2. Copy `.envrc-sample` to `.envrc` and set its `CLOUDFLARE_ACCOUNT_ID` to the Cloudflare account that will
 own the worker.
 
 3. Source / load `.envrc`, either manually:
@@ -54,7 +54,7 @@ own the worker.
 
    Or let [direnv] do it for you automatically.
 
-8. Configure `wrangler.toml`.
+8. Configure `wrangler.jsonc`.
 
 Then, to publish a new version, simply run:
 
